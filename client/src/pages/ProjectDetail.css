@@ -1,0 +1,114 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--color-gold);
+  font-weight: 500;
+}
+
+.project-detail__gallery {
+  margin-bottom: 2.5rem;
+}
+
+.project-detail__main {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16/10;
+  background: var(--color-bg-alt);
+  margin-bottom: 1rem;
+}
+
+.project-detail__main img,
+.project-detail__main video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.gallery-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.9);
+  color: var(--color-brown);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.gallery-nav.prev { left: 1rem; }
+.gallery-nav.next { right: 1rem; }
+
+.project-detail__thumbs {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.project-detail__thumbs button {
+  flex-shrink: 0;
+  width: 80px;
+  height: 60px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2px solid transparent;
+  opacity: 0.7;
+}
+
+.project-detail__thumbs button.active {
+  border-color: var(--color-gold);
+  opacity: 1;
+}
+
+.project-detail__thumbs img,
+.project-detail__thumbs video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-detail h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin: 0.5rem 0 1rem;
+}
+
+.project-detail__desc {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  max-width: 720px;
+}
+
+.project-detail__meta {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+@media (min-width: 640px) {
+  .project-detail__meta { grid-template-columns: repeat(2, 1fr); }
+}
+
+.project-detail__meta div strong {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-gold);
+  margin-bottom: 0.25rem;
+}
+
+.project-detail__meta span {
+  color: var(--color-text);
+}
