@@ -122,7 +122,7 @@ Without Cloudinary, files are stored in `server/uploads/` and served at `/upload
 ## Production Build
 
 ```bash
-npm run build
+npm install
 ```
 
 Serve `client/dist` via nginx or similar, and run the API with `npm start` in `server/`.
